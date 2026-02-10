@@ -1,34 +1,40 @@
-# Money Stories Backend (FastAPI)
+## 🚀 Research Tool Implementation (Option B)
 
-This is a simple backend application built using FastAPI.
+This backend implements **Option B – Earnings Call / Management Commentary Summary**
+as part of the Tech Intern L2 Assignment.
 
-## Features
-- Health check API
-- Stories API to return money stories
+### 🔹 Flow
+1. Upload a PDF or TXT document (earnings call / commentary)
+2. Backend extracts text from the document
+3. Analyze API processes the text and returns structured insights
 
-## Tech Stack
-- Python
-- FastAPI
-- Uvicorn
+---
 
-## How to Run
+## 📌 APIs
 
-1. Install dependencies:
+### 1️⃣ Upload Document
+**POST** `/upload`
+
+- Accepts: PDF / TXT
+- Extracts text from document
+- Returns extracted content (first 1000 chars)
+
+### 2️⃣ Analyze Research Text
+**POST** `/analyze`
+
+**Input**
+```json
+
+
+---
+
+## ▶️ How to Run Locally
+
+```bash
 pip install -r requirements.txt
+uvicorn main:app --reload
 
-2. Run the server:
-python -m uvicorn main:app --reload
-
-3. Open browser:
-http://127.0.0.1:8000/docs
-Note: The API runs locally. Start the server before opening the docs URL.
-
-
-## APIs
-
-GET /
-Returns a welcome message
-
-GET /stories
-Returns sample money stories
+{
+  "text": "Company reported strong revenue growth but also some loss"
+}
 
