@@ -21,6 +21,8 @@ python -m uvicorn main:app --reload
 
 3. Open browser:
 http://127.0.0.1:8000/docs
+Note: The API runs locally. Start the server before opening the docs URL.
+
 
 ## APIs
 
@@ -29,3 +31,4 @@ Returns a welcome message
 
 GET /stories
 Returns sample money stories
+
